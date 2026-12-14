@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanav Sachdeva | Business Analyst Portfolio</title>
+<meta name="description" content="Portfolio of Kanav Sachdeva, aspiring business analyst: U.S. government bid wins, federal contract analysis, a Tableau club health dashboard and Rotaract zone leadership.">
+<meta name="theme-color" content="#05060f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#05060f;--ink:#f2f3ff;--mute:#9aa0c8;--cor:#ff5a3c;--co:#4d5bff;--glass:rgba(12,14,34,.78);--edge:rgba(150,160,255,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"Arial Black",sans-serif;font-weight:700;line-height:1.02;margin:0}
+h2{font-size:clamp(34px,5.6vw,80px);letter-spacing:-.02em}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--cor);outline-offset:3px}
+.band{position:relative;z-index:2;padding-block:clamp(80px,12vw,160px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lbl{display:inline-flex;align-items:center;gap:10px;color:var(--cor);font-weight:600;margin-bottom:18px}
+.lbl::before{content:"";width:28px;height:2px;background:var(--cor)}
+.c{color:var(--cor)}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:760px){.band{padding-block:72px}h2{font-size:clamp(30px,8.6vw,44px)}html{scroll-padding-top:70px}}
+</style>
+</head>
+<body>
+
+<style>
+#load{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;justify-content:flex-end;padding:max(5vw,16px);transition:transform .9s cubic-bezier(.8,0,.2,1)}
+#load.out{transform:translateY(-100%)}
+#load .n{font-family:Unbounded,sans-serif;font-weight:800;font-size:clamp(80px,18vw,240px);line-height:.85}
+#load .t{color:var(--mute);margin-bottom:10px}
+#load .bar{height:3px;background:var(--cor);transform-origin:0;transform:scaleX(0);margin-top:20px}
+#cur,#dot{position:fixed;left:0;top:0;z-index:60;pointer-events:none;border-radius:50%;display:none}
+#cur{width:42px;height:42px;margin:-21px;border:1.5px solid rgba(255,255,255,.7);transition:width .25s,height .25s,margin .25s,background .25s,border-color .25s}
+#cur.big{width:84px;height:84px;margin:-42px;background:rgba(255,90,60,.15);border-color:var(--cor)}
+#dot{width:6px;height:6px;margin:-3px;background:var(--cor)}
+#prog{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--cor);transform-origin:0;transform:scaleX(0);z-index:40}
+nav{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px max(5vw,16px)}
+nav .logo{font-family:Unbounded,sans-serif;font-weight:800;text-decoration:none;font-size:18px;flex:none}
+nav .links{display:flex;gap:4px;padding:5px;border-radius:999px;background:var(--glass);border:1px solid var(--edge);overflow-x:auto;scrollbar-width:none}
+nav .links a{text-decoration:none;font-weight:500;font-size:14px;padding:9px 15px;border-radius:999px;white-space:nowrap;transition:background .25s,color .25s}
+nav .links a.on{background:var(--ink);color:var(--bg)}
+#mb{display:none;align-items:center;gap:10px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--edge);background:var(--glass);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+#mb i{display:grid;gap:4px}#mb i::before,#mb i::after{content:"";width:18px;height:2px;background:currentColor;transition:transform .3s}
+.open #mb i::before{transform:translateY(3px) rotate(45deg)}.open #mb i::after{transform:translateY(-3px) rotate(-45deg)}
+#menu{position:fixed;inset:0;z-index:25;background:var(--bg);display:flex;flex-direction:column;justify-content:center;gap:6px;padding:90px max(6vw,20px) 40px;transform:translateY(-100%);transition:transform .6s cubic-bezier(.8,0,.2,1);visibility:hidden}
+.open #menu{transform:none;visibility:visible}
+#menu a{font-family:Unbounded,sans-serif;font-weight:700;font-size:clamp(34px,10vw,56px);text-decoration:none;line-height:1.25;opacity:0;transform:translateY(30px);transition:opacity .4s,transform .5s}
+.open #menu a{opacity:1;transform:none}
+#menu a span{color:var(--cor);font-size:.4em;margin-right:12px;vertical-align:middle}
+#menu p{margin-top:28px;color:var(--mute)}
+@media(max-width:760px){nav{background:rgba(5,6,15,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:12px 16px;border-bottom:1px solid var(--edge)}nav .links{display:none}#mb{display:inline-flex}}
+</style>
+<div id="load" aria-hidden="true"><div class="t">Kanav Sachdeva · Portfolio</div><div class="n" id="ln">0</div><div class="bar" id="lb"></div></div>
+<div id="cur"></div><div id="dot"></div><div id="prog"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<nav aria-label="Sections"><a class="logo" href="#top">KS<span class="c">.</span></a><div class="links"><a href="#top" data-i="0">Home</a><a href="#wins" data-i="1">Wins</a><a href="#work" data-i="2">Experience</a><a href="#projects" data-i="3">Projects</a><a href="#lead" data-i="4">Leadership</a><a href="#contact" data-i="6">Contact</a></div><button id="mb" type="button" aria-expanded="false" aria-controls="menu">Menu <i></i></button></nav>
+<div id="menu" aria-label="Menu"><a href="#top"><span>01</span>Home</a><a href="#wins"><span>02</span>Wins</a><a href="#work"><span>03</span>Experience</a><a href="#projects"><span>04</span>Projects</a><a href="#lead"><span>05</span>Leadership</a><a href="#contact"><span>06</span>Contact</a><p>sachdevakanav3@gmail.com</p></div>
+
+<style>
+.hero{min-height:100svh;display:flex;align-items:center;padding-top:120px}
+@media(max-width:760px){.hero{padding-top:96px}.hero .scroll{display:none}.intro{margin:18px 0 28px}.cta .btn{flex:1 1 auto;justify-content:center}.big{font-size:clamp(88px,30vw,140px)}.kp{gap:8px}.kp div{padding:14px}.ct{min-height:auto}.ct .huge{font-size:clamp(56px,19vw,120px)}.card .no{font-size:80px}}
+.hero .wrap{width:100%}
+.hero .tag{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;border:1px solid var(--edge);background:var(--glass);font-size:14px;font-weight:500}
+.hero .tag i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:ping 1.8s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(61,220,132,0)}}
+.name{font-size:clamp(52px,13.5vw,170px);font-weight:800;line-height:.9;letter-spacing:-.03em;margin:26px 0 22px;max-width:9ch}
+.name span{display:inline-block;transform:translateY(110%);opacity:0;transition:transform 1s cubic-bezier(.2,.9,.2,1),opacity 1s}
+.ready .name span{transform:none;opacity:1}
+.role{font-family:Unbounded,sans-serif;font-size:clamp(18px,2.2vw,28px);font-weight:500;color:var(--mute)}
+.role b{color:var(--ink);font-weight:700}
+.intro{max-width:52ch;font-size:clamp(16px,1.5vw,19px);color:#d3d6f2;margin:22px 0 34px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--edge);background:var(--glass);color:var(--ink);font-size:16px;cursor:pointer;overflow:hidden;transition:transform .25s,border-color .25s}
+.btn.p{background:var(--cor);border-color:var(--cor);color:#fff}
+.btn:hover{border-color:var(--ink)}
+.scroll{position:absolute;bottom:28px;left:max(5vw,16px);display:flex;align-items:center;gap:12px;color:var(--mute);font-size:14px}
+.scroll i{width:1px;height:46px;background:linear-gradient(var(--cor),transparent);animation:drip 1.8s infinite}
+@keyframes drip{from{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}to{transform:scaleY(0);transform-origin:bottom}}
+</style>
+<header class="band hero" id="top" data-s="0"><div class="wrap">
+  <span class="tag"><i></i>Open to analyst internships · June 2027</span>
+  <h1 class="name" id="name" aria-label="Kanav Sachdeva">Kanav Sachdeva</h1>
+  <div class="role">I'm a <b id="role">business analyst</b><span class="c">_</span></div>
+  <p class="intro">I turn messy business questions into clear recommendations: helping win U.S. government contracts, analysing $277.5bn of federal spending and leading 800+ Rotaractors across 18 clubs. B.Tech IT, Delhi Technological University.</p>
+  <div class="cta"><a class="btn p mag" href="#projects">See my work ↓</a><a class="btn mag" href="#contact">Let's talk</a></div>
+</div><div class="scroll"><i></i>Scroll to explore</div></header>
+
+<style>
+.wins .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+.big{font-family:Unbounded,sans-serif;font-weight:800;font-size:clamp(96px,17vw,240px);line-height:.85;letter-spacing:-.04em}
+.big small{font-size:.32em;color:var(--mute);letter-spacing:0}
+.wins p{font-size:clamp(17px,1.6vw,20px);color:#d3d6f2;max-width:46ch}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.kp div{background:var(--glass);border:1px solid var(--edge);border-radius:18px;padding:18px}
+.kp b{display:block;font-family:Unbounded,sans-serif;font-size:clamp(26px,3vw,40px)}
+.kp span{color:var(--mute);font-size:14px}
+@media(max-width:820px){.wins .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wins" id="wins" data-s="1"><div class="wrap">
+  <div><span class="lbl">Track record</span><div class="big"><span class="c">10</span><small>/50</small></div></div>
+  <div>
+    <h2 class="scr" style="font-size:clamp(28px,3.6vw,48px)">Bids won.</h2>
+    <p>As an Associate Proposal Writer I prepared compliant proposals for U.S. federal, state and local government bids. Ten of the fifty became contract wins.</p>
+    <div class="kp"><div><b class="count" data-to="20" data-suf="%">20%</b><span>win rate</span></div><div><b class="count" data-to="6">6</b><span>clients</span></div><div><b class="count" data-to="50">50</b><span>bids</span></div></div>
+  </div>
+</div></section>
+
+<style>
+.hs{position:relative;z-index:2}
+.hs .pin{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.hs .head{padding-inline:max(5vw,16px);margin-bottom:34px}
+.track{display:flex;gap:24px;padding-inline:max(5vw,16px);will-change:transform}
+.card{flex:none;width:min(560px,82vw);background:var(--glass);border:1px solid var(--edge);border-radius:28px;padding:clamp(24px,3vw,38px);position:relative;overflow:hidden}
+.card .no{position:absolute;right:20px;top:6px;font-family:Unbounded,sans-serif;font-weight:800;font-size:110px;line-height:1;color:rgba(255,255,255,.05)}
+.card .when{color:var(--cor);font-weight:600;font-size:14px}
+.card h3{font-size:clamp(22px,2.4vw,30px);margin:10px 0 4px}
+.card .org{color:var(--mute);font-weight:500}
+.card .m{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.card .m span{border:1px solid var(--cor);color:#ffb3a3;border-radius:999px;padding:5px 13px;font-size:14px;font-weight:600}
+.card ul{margin:0;padding-left:18px;color:#d3d6f2}
+.card li{margin:6px 0}
+@media(max-width:820px){.hs{height:auto!important}.hs .pin{position:static;height:auto;padding-block:80px}.track{flex-direction:column;transform:none!important}.card{width:100%}}
+</style>
+<section class="hs" id="work" data-s="2"><div class="pin">
+  <div class="head"><span class="lbl">Experience</span><h2 class="scr">Where I've done the work</h2></div>
+  <div class="track" id="track"></div>
+</div></section>
+
+<style>
+.plist{margin-top:50px;border-top:1px solid var(--edge)}
+.prow{display:grid;grid-template-columns:minmax(0,90px) minmax(0,1.3fr) minmax(0,1fr) auto;gap:24px;align-items:center;padding:34px 0;border-bottom:1px solid var(--edge);text-decoration:none;position:relative;transition:padding .35s}
+.prow::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,90,60,.16),transparent);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.8,.2,1);z-index:-1;border-radius:12px}
+@media(hover:hover){.prow:hover{padding-inline:20px}.prow:hover::before{transform:none}.prow:hover .go{background:var(--cor);transform:rotate(-45deg)}}
+.prow .i{font-family:Unbounded,sans-serif;color:var(--cor);font-weight:700}
+.prow h3{font-size:clamp(22px,2.8vw,38px)}
+.prow .tg{color:var(--mute);font-size:14px;margin-top:8px}
+.prow p{margin:0;color:#d3d6f2}
+.prow .stat{font-family:Unbounded,sans-serif;font-weight:800;font-size:clamp(22px,2.4vw,32px);color:var(--ink);display:block;margin-bottom:6px}
+.prow .go{width:58px;height:58px;border-radius:50%;border:1px solid var(--edge);display:grid;place-items:center;font-size:22px;transition:background .3s,transform .4s}
+
+@media(max-width:860px){.prow{grid-template-columns:minmax(0,1fr) auto}.prow .i{display:none}.prow>p{grid-column:1/-1;order:3}}
+</style>
+<section class="band" id="projects" data-s="3"><div class="wrap">
+  <span class="lbl">Selected projects</span>
+  <h2 class="scr">Things I've built</h2>
+  <div class="plist">
+    <a class="prow" href="https://github.com/Kanav0301/bid-desk">
+      <span class="i">01</span>
+      <div><h3>The Bid Desk</h3><div class="tg">Federal IT contract analysis · Python · SQL · USAspending API · Dec 2026</div></div>
+      <p><span class="stat">$277.5bn</span>Analysed 202,567 federal IT contracts. Small-business share fell 3.6 points; 8 of the top 10 small-business winners are resellers. A 6-signal Bid Priority Score held its top 3 in 78%+ of 728 weightings.</p>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
+    <a class="prow" href="https://public.tableau.com/app/profile/kanav.sachdeva1784/viz/ZonePrithviClubHealthDashboardsimulateddata/Dashboard1">
+      <span class="i">02</span>
+      <div><h3>Rotaract Zonal Club Health Dashboard</h3><div class="tg">Tableau · Portfolio project · Dec 2026</div></div>
+      <p><span class="stat">18 clubs</span>One view of membership, attendance, projects and reporting, with a growth scorecard and watch-list flag that surfaces the 5 clubs needing support.</p>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
+    <a class="prow" href="https://www.linkedin.com/in/kanav-sachdeva/">
+      <span class="i">03</span>
+      <div><h3>If I Were The CEO</h3><div class="tg">Strategy case series · LinkedIn · 2025 – 2026</div></div>
+      <p><span class="stat">~5,500 views</span>CEO-level cases on Spotify, Zomato and Swiggy, diagnosing growth and cost problems and proposing ecosystem, pricing and shared-fleet strategies.</p>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
+  </div>
+</div></section>
+
+<style>
+.lead .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,90px)}
+.lead .bigs{display:flex;gap:30px;flex-wrap:wrap;margin-top:30px}
+.lead .bigs b{display:block;font-family:Unbounded,sans-serif;font-weight:800;font-size:clamp(48px,6vw,84px);line-height:1}
+.lead .bigs span{color:var(--mute)}
+.rl{background:var(--glass);border:1px solid var(--edge);border-radius:26px;padding:clamp(22px,3vw,34px);margin-bottom:18px}
+.rl .when{color:var(--cor);font-weight:600;font-size:14px}
+.rl h3{font-size:clamp(22px,2.4vw,30px);margin:8px 0 4px}
+.rl .org{color:var(--mute)}
+.rl p{margin:14px 0 0;color:#d3d6f2}
+.aw{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.aw span{background:var(--ink);color:var(--bg);border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px}
+@media(max-width:860px){.lead .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band lead" id="lead" data-s="4"><div class="wrap">
+  <div>
+    <span class="lbl">Leadership</span>
+    <h2 class="scr">Leading a whole zone</h2>
+    <div class="bigs"><div><b class="count" data-to="800" data-suf="+">800+</b><span>Rotaractors</span></div><div><b class="count" data-to="18">18</b><span>clubs</span></div><div><b class="count" data-to="250" data-suf="+">250+</b><span>initiatives</span></div></div>
+  </div>
+  <div>
+    <div class="rl"><div class="when">Jul 2026 – Present</div><h3>Zonal Rotaract Representative</h3><div class="org">Zone Prithvi · Rotary International District 3011</div><p>Manage 800+ Rotaractors across 18 clubs, coordinating club leaders and zone-level activities.</p></div>
+    <div class="rl"><div class="when">Jul 2025 – Jun 2026</div><h3>President</h3><div class="org">Rotaract Club of Delhi Genesis Midwest</div><p>Led a 30-member executive team across 7 departments, directing 250+ initiatives in community service, professional development and membership.</p>
+      <div class="aw"><span>Club of the Year · Delhi</span><span>Club of the Year · India</span><span>6 international awards</span></div></div>
+  </div>
+</div></section>
+
+<style>
+.mq{position:relative;z-index:2;overflow:hidden;white-space:nowrap;border-block:1px solid var(--edge);padding:26px 0;background:rgba(5,6,15,.55)}
+.mq div{display:inline-flex;gap:48px;animation:mq 34s linear infinite;font-family:Unbounded,sans-serif;font-weight:700;font-size:clamp(26px,4vw,52px)}
+.mq.r div{animation-direction:reverse;color:transparent;-webkit-text-stroke:1px rgba(242,243,255,.55)}
+.mq span::after{content:"✦";margin-left:48px;color:var(--cor);-webkit-text-stroke:0}
+@keyframes mq{to{transform:translateX(-50%)}}
+.sk .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px}
+.skc{background:var(--glass);border:1px solid var(--edge);border-radius:24px;padding:26px}
+.skc h3{font-size:18px;margin-bottom:16px;color:var(--cor)}
+.skc p{margin:0;color:#d3d6f2;line-height:1.9}
+@media(max-width:860px){.sk .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills" data-s="5" style="position:relative;z-index:2;padding-top:40px">
+  <div class="mq" aria-hidden="true"><div id="mq1"></div></div>
+  <div class="mq r" aria-hidden="true"><div id="mq2"></div></div>
+  <div class="band sk" style="padding-top:70px"><div class="wrap" style="margin-top:0">
+    <div class="skc"><h3>Business analysis</h3><p>Requirements analysis · Stakeholder management · Market &amp; competitive research · Business case structuring · Process improvement · Strategic planning · SWOT · Porter's Five Forces · Root cause analysis</p></div>
+    <div class="skc"><h3>Tools</h3><p>Excel · SQL · Python · Tableau · PowerPoint · Word · Notion · Microsoft Teams</p></div>
+    <div class="skc"><h3>Education &amp; certifications</h3><p>B.Tech Information Technology, Delhi Technological University (2028) · Coursework: DBMS, Data Science &amp; Visualization, CRM, Engineering Economics · McKinsey Forward Program · BCG Strategy Consulting Job Simulation (Forage)</p></div>
+  </div></div>
+</section>
+
+<style>
+.ct{min-height:100svh;display:flex;align-items:center;text-align:center}
+.ct .wrap{width:100%}
+.ct .huge{font-size:clamp(64px,15vw,230px);font-weight:800;letter-spacing:-.04em;line-height:.88}
+.ct .huge span{display:inline-block;transition:transform .35s cubic-bezier(.2,.9,.3,1.4),color .3s}
+.ct .huge span:hover{transform:translateY(-18px) rotate(-8deg);color:var(--cor)}
+.ct p{max-width:56ch;margin:28px auto 34px;color:#d3d6f2;font-size:18px}
+.ct .cta{justify-content:center}
+.ct .mail{margin-top:22px;font-family:Unbounded,sans-serif;font-size:clamp(16px,2vw,22px)}
+.ct small{display:block;margin-top:70px;color:var(--mute)}
+</style>
+<footer class="band ct" id="contact" data-s="6"><div class="wrap">
+  <span class="lbl">Contact</span>
+  <h2 class="huge" id="talk" aria-label="Let's talk">Let's talk</h2>
+  <p>Looking for business analyst and consulting internships from June 2027, in Delhi NCR, Bangalore, Mumbai, Pune, Hyderabad or remote.</p>
+  <div class="cta"><a class="btn p mag" href="mailto:sachdevakanav3@gmail.com">Email me ↗</a><a class="btn mag" href="https://www.linkedin.com/in/kanav-sachdeva/">LinkedIn ↗</a><button class="btn mag" id="copy" type="button">Copy email</button></div>
+  <div class="mail">sachdevakanav3@gmail.com</div>
+  <small>© 2026 Kanav Sachdeva · Designed to stand out</small>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const split=(el,step)=>{const t=el.textContent;el.innerHTML=t.split(' ').map(w=>`<span style="white-space:nowrap">${[...w].map(ch=>`<span>${esc(ch)}</span>`).join('')}</span>`).join(' ');
+  el.querySelectorAll('span span').forEach((s,i)=>s.style.transitionDelay=(i*step).toFixed(3)+'s')};
+split($('#name'),.045);split($('#talk'),.03);
+$$('#name>span,#talk>span').forEach(s=>{s.style.transform='none';s.style.opacity=1});
+
+const load=$('#load');
+const done=()=>{load.classList.add('out');document.body.classList.add('ready');setTimeout(()=>load.remove(),1000)};
+if(calm){done()}else{const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1300),e=1-(1-k)**3;$('#ln').textContent=Math.round(e*100);$('#lb').style.transform=`scaleX(${e})`;k<1?requestAnimationFrame(f):setTimeout(done,150)};requestAnimationFrame(f)}
+
+const roles=['business analyst','strategy thinker','zone leader','data storyteller','proposal writer'];
+const CH='ABCDEFGHIJKLMNOPQRSTUVWXYZ#%&$@0123456789';
+const scramble=(el,to,dur=700)=>{if(calm){el.textContent=to;return}const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/dur),n=Math.floor(to.length*k);
+  el.textContent=to.slice(0,n)+[...to.slice(n)].map(c=>c===' '?' ':CH[Math.random()*CH.length|0]).join('');if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+let ri=0;if(!calm)setInterval(()=>{ri=(ri+1)%roles.length;scramble($('#role'),roles[ri],600)},2600);
+
+const fmt=el=>{const v=+el.dataset.v;return v.toLocaleString('en-US')+(el.dataset.suf||'')};
+const count=el=>{if(calm)return;const to=+el.dataset.to,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1500),e=1-(1-k)**3;el.dataset.v=Math.round(to*e);el.textContent=fmt(el);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;if(t.classList.contains('count'))count(t);else if(t.classList.contains('scr'))scramble(t,t.dataset.t||t.textContent,900);io.unobserve(t)}),{threshold:.5});
+$$('.scr').forEach(el=>{el.dataset.t=el.textContent;io.observe(el)});$$('.count').forEach(el=>io.observe(el));
+
+const jobs=[
+ {t:'Associate Proposal Writer',o:'Kaushik Consulting LLC · Remote',w:'May 2026 – Present',m:['10 wins / 50 bids','20% win rate','6 clients'],b:['Prepared compliant proposals for 50 U.S. federal, state and local government bids across 6 clients, contributing to 10 contract wins.','Analyzed RFPs, RFQs and RFIs for eligibility and compliance to support go/no-go decisions.','Tracked the bid pipeline in Excel and coordinated with recruitment and BD teams.']},
+ {t:'Business Development Intern',o:'Black Box Limited · Gurugram',w:'Jun 2026 – Jul 2026',m:['25+ win plans','200+ CXOs profiled','2 enterprise meetings'],b:['Built 25+ account-specific win plans analyzing client priorities, competition and tech landscapes.','Profiled 200+ enterprise decision-makers (CIOs, CTOs, CISOs) via LinkedIn and Lusha, helping secure 2 meetings with large enterprise accounts.']},
+ {t:'Strategy & Consulting Intern',o:'Indian School of Business · Mohali',w:'Dec 2025 – Jan 2026',m:['250+ records analysed','Letter of Recommendation'],b:['Analyzed 250+ student records to help train an in-house AI model for process automation, working directly with the Director – IT.','Prepared recommendations and executive presentations for senior stakeholders.']}
+];
+$('#track').innerHTML=jobs.map((j,i)=>`<article class="card"><span class="no">0${i+1}</span><div class="when">${esc(j.w)}</div><h3>${esc(j.t)}</h3><div class="org">${esc(j.o)}</div><div class="m">${j.m.map(x=>`<span>${esc(x)}</span>`).join('')}</div><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></article>`).join('');
+
+const mqw=['Requirements analysis','Excel','SQL','Python','Tableau','Market research','Stakeholder management','Bid strategy'];
+$('#mq1').innerHTML=[...mqw,...mqw].map(x=>`<span>${esc(x)}</span>`).join('');
+const mq2=['SWOT','Porter\'s Five Forces','Root cause analysis','PowerPoint','Process improvement','Strategic planning'];
+$('#mq2').innerHTML=[...mq2,...mq2].map(x=>`<span>${esc(x)}</span>`).join('');
+
+const hs=$('.hs'),track=$('#track');
+const sizeHs=()=>{if(innerWidth<=820){hs.style.height='';return}hs.style.height=(track.scrollWidth-innerWidth+innerHeight)+'px'};
+sizeHs();addEventListener('resize',sizeHs);
+
+const prog=$('#prog'),links=$$('nav .links a'),secs=$$('[data-s]');let shape=0;
+const onScroll=()=>{const max=document.documentElement.scrollHeight-innerHeight;prog.style.transform=`scaleX(${max>0?scrollY/max:0})`;
+  if(innerWidth>820){const r=hs.getBoundingClientRect(),span=hs.offsetHeight-innerHeight,k=Math.min(1,Math.max(0,-r.top/span));track.style.transform=`translateX(${-k*(track.scrollWidth-innerWidth)}px)`}
+  let cur=0;secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.5)cur=+s.dataset.s});shape=cur;
+  links.forEach(a=>a.classList.toggle('on',+a.dataset.i===cur||(cur===5&&a.dataset.i==='4')))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+if(fine&&!calm){
+  const cur=$('#cur'),dot=$('#dot');cur.style.display=dot.style.display='block';let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my;
+  addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;dot.style.transform=`translate(${mx}px,${my}px)`});
+  const loop=()=>{cx+=(mx-cx)*.18;cy+=(my-cy)*.18;cur.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(loop)};loop();
+  $$('a,button').forEach(el=>{el.addEventListener('pointerenter',()=>cur.classList.add('big'));el.addEventListener('pointerleave',()=>cur.classList.remove('big'))});
+  $$('.mag').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.3}px,${(e.clientY-r.top-r.height/2)*.4}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+}
+
+const mb=$('#mb'),setM=o=>{document.body.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.firstChild.textContent=o?'Close ':'Menu ';document.documentElement.style.overflow=o?'hidden':''};
+mb.addEventListener('click',()=>setM(!document.body.classList.contains('open')));
+$$('#menu a').forEach((a,i)=>{a.style.transitionDelay=(.15+i*.05)+'s';a.addEventListener('click',()=>setM(false))});
+addEventListener('keydown',e=>{if(e.key==='Escape')setM(false)});
+const cb=$('#copy');cb.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('sachdevakanav3@gmail.com');cb.textContent='Copied ✓'}catch(e){cb.textContent='Use the address below'}setTimeout(()=>cb.textContent='Copy email',2500)});
+
+if(window.THREE){
+  const T=THREE,cv=$('#gl'),mob=innerWidth<760,N=mob?1100:3600;
+  const R=new T.WebGLRenderer({canvas:cv,antialias:false,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,mob?1.5:2));
+  const S=new T.Scene(),C=new T.PerspectiveCamera(55,1,.1,100);C.position.z=mob?9:7;
+  const size=()=>{R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix()};size();addEventListener('resize',size);
+  const rnd=(a=1)=>(Math.random()*2-1)*a;
+  const W=new T.Color('#c9cdff'),O=new T.Color('#ff5a3c'),B=new T.Color('#4d5bff');
+  const mk=fn=>{const p=new Float32Array(N*3),c=new Float32Array(N*3);for(let i=0;i<N;i++){const r=fn(i);p.set(r[0],i*3);c.set(r[1].toArray(),i*3)}return {p,c}};
+  const shapes=[
+    mk(i=>{const k=i/N,phi=Math.acos(1-2*k),th=Math.PI*(1+Math.sqrt(5))*i,r=2.3+rnd(.08);return [[r*Math.sin(phi)*Math.cos(th),r*Math.sin(phi)*Math.sin(th),r*Math.cos(phi)],i%9===0?O:(i%3?W:B)]}),
+    mk(i=>{const t=i%50,col=t%10,row=t/10|0,won=[3,8,14,19,22,27,33,38,41,46].includes(t);return [[(col-4.5)*.52+rnd(.17),(2-row)*.52+rnd(.17),rnd(.12)],won?O:B]}),
+    mk(i=>{const k=i/N,a=k*Math.PI*10,s=i%2?1:-1;return [[Math.cos(a+(s>0?0:Math.PI))*1.3+rnd(.06),(k-.5)*5.6,Math.sin(a+(s>0?0:Math.PI))*1.3+rnd(.06)],k<.33?O:(k<.66?B:W)]}),
+    mk(i=>{const b=i%3,h=[2.6,3.4,1.8][b];return [[(b-1)*1.3+rnd(.38),-1.6+Math.random()*h,rnd(.38)],b===1?O:(b===0?B:W)]}),
+    mk(i=>{const k=i%10;if(k<3){const r=.5+rnd(.1),a=Math.random()*6.283,z=rnd(1);return [[r*Math.cos(a)*Math.sqrt(1-z*z),r*Math.sin(a)*Math.sqrt(1-z*z),r*z],O]}
+      const n=i%18,a=n/18*6.283,R2=2.5;if(k<5){const t=Math.random();return [[Math.cos(a)*R2*t,Math.sin(a)*R2*t*.62,rnd(.03)],B]}
+      return [[Math.cos(a)*R2+rnd(.16),Math.sin(a)*R2*.62+rnd(.16),rnd(.16)],[2,6,9,13,16].includes(n)?O:W]}),
+    mk(i=>{const a=i/N*6.283*3,r=2.4+Math.sin(a*5)*.25;return [[Math.cos(a)*r,Math.sin(a*3)*.35+rnd(.05),Math.sin(a)*r],i%7===0?O:W]}),
+    mk(i=>{const arm=i%3,k=Math.random(),a=arm/3*6.283+k*5,r=k*3.4;return [[Math.cos(a)*r+rnd(.22*k),rnd(.12),Math.sin(a)*r+rnd(.22*k)],k<.2?O:(arm===0?B:W)]})
+  ];
+  const off=[2.2,-2.7,2.6,3,2.6,0,0],op=[.95,.5,.6,.38,.45,.45,.9],opM=[.75,.28,.2,.16,.22,.2,.55];
+  const g=new T.BufferGeometry(),pos=shapes[0].p.slice(),col=shapes[0].c.slice();
+  if(!calm)for(let i=0;i<pos.length;i++)pos[i]=rnd(9);
+  g.setAttribute('position',new T.BufferAttribute(pos,3));g.setAttribute('color',new T.BufferAttribute(col,3));
+  const sc=document.createElement('canvas');sc.width=sc.height=64;const x=sc.getContext('2d'),gr=x.createRadialGradient(32,32,0,32,32,32);gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(.35,'rgba(255,255,255,.55)');gr.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=gr;x.fillRect(0,0,64,64);
+  const M=new T.PointsMaterial({size:mob?.07:.06,map:new T.CanvasTexture(sc),vertexColors:true,transparent:true,depthWrite:false,blending:T.AdditiveBlending,opacity:mob?.6:.95});
+  const P=new T.Points(g,M),G=new T.Group();G.add(P);S.add(G);
+  let tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5});
+  const tick=()=>{const s=shapes[shape]||shapes[0],sp=calm?1:.055;
+    for(let i=0;i<pos.length;i++){pos[i]+=(s.p[i]-pos[i])*sp;col[i]+=(s.c[i]-col[i])*sp}
+    g.attributes.position.needsUpdate=true;g.attributes.color.needsUpdate=true;
+    const ox=mob?0:off[shape];M.opacity+=((mob?opM[shape]:op[shape])-M.opacity)*.05;G.position.x+=(ox-G.position.x)*.05;
+    if(!calm){P.rotation.y+=shape===1||shape===4?.0015:.003;P.rotation.y%=6.283}
+    if(shape===1||shape===4){P.rotation.y*=.94}
+    G.rotation.x+=(ty*.4-G.rotation.x)*.05;G.rotation.y+=(tx*.6-G.rotation.y)*.05;
+    R.render(S,C);requestAnimationFrame(tick)};
+  tick();
+}
+}
+</script>
+</body>
+</html>
